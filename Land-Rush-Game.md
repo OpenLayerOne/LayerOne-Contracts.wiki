@@ -2,7 +2,7 @@
 
 The more distributed the token, the greater the possibility for tile owners to participate in governances, consensus driven registries, and geo staking applications.
 
-In an effort to greater distribute the ERC721 tokens, we are creating a land rush game to incentivize ownership.  The land rush will start at 1 Eth/tile and drop to 0 Eth/tile over the course of 8 days until we are able to mint over 100,000 tiles.  This will ensure a good basis to begin building the platform-level utilities, services, and games on top of LayerOne.
+In an effort to greater distribute the LayerOne ERC721 Land tokens, we are creating a [land rush game](https://github.com/OpenLayerOne/LayerOne-Contracts/blob/master/contracts/721Crowdsale/Capped721DutchCrowdsale.sol) to incentivize ownership.  The land rush will start at 1 Eth/tile and drop to 0 Eth/tile over the course of 8 days until we are able to mint over 100,000 tiles.  This will ensure a good basis to begin building the platform-level utilities, services, and games on top of LayerOne.
 
 Here are the specifics:
 
