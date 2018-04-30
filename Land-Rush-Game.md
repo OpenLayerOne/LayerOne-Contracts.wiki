@@ -4,7 +4,7 @@ The more distributed the token, the greater the possibility for tile owners to p
 
 In an effort to initially distribute the LayerOne ERC721 Land tokens, we created the game Land Rush.  We're using token economics and a dutch auction to distribute the earth via [this smart contract](https://github.com/OpenLayerOne/LayerOne-Contracts/blob/master/contracts/721Crowdsale/Capped721DutchCrowdsale.sol).  
 
-The land rush will start at 0.5 ETH/tile and drop to 0 over the course of 21 days.  The first goal of the Land Rush game is to mint 100,000 land tokens.  This will ensure a good basis to begin building the platform-level utilities, services, and games on top of LayerOne.  As land tiles are minted, we will be minting and distributing a new ERC20 token, Gold, which will be the primary utility token used in the game.  Gold has a total supply of 20 million Gold and will be distributed more heavily to early adopters.
+The land rush will start at 0.5 ETH/tile and drop to 0 over the course of 21 days.  The first goal of the Land Rush game is to mint 100,000 land tokens and distribute 10M Gold.  This will ensure a good basis to begin building the platform-level utilities, services, and games on top of LayerOne.  As land tiles are minted, we also mint and distribute a new ERC20 token, Gold, which will be the primary utility token used in the game.  Gold has a total supply of 20 million Gold and will be distributed more heavily to early adopters.
 
 ### Details of the Land Rush Game:
 
