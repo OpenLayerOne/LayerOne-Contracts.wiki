@@ -21,7 +21,7 @@ The land rush will start at 0.5 ETH/tile and drop to 5 Finney/tile over the cour
 Land Supply | Gold Distributed to Buyer | Gold Supply
 -- | -- | --
 0 - 20,000 | 200 | 4M
-20k - 40k | 140 | 2.8M
-40k - 60k | 90 | 1.8M
-60k - 80k | 50 | 1M
-80k - 100,000 | 20 | 400K
+20k - 40k | 140 | 6.8M
+40k - 60k | 90 | 8.6M
+60k - 80k | 50 | 9.6M
+80k - 100,000 | 20 | 10M
