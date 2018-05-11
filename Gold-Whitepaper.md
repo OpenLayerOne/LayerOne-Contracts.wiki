@@ -1,5 +1,5 @@
 ## Land Rush Gold (LRG)
-The ERC20 Token of Land Rush and LayerOne!
+The ERC20 Token of Land Rush!
 
 Half of the total supply of Gold, that's 100,000,000 LRG "pronounced large 😆" will be distributed in the LandRush game’s initial land sale.
 
