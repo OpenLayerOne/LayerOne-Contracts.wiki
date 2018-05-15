@@ -1,9 +1,12 @@
 ## Land Rush Gold (LRG)
-The ERC20 Token of Land Rush!
+The ERC20 Token (crypto-currency) of Land Rush.  
 
-Half of the total supply of Gold, that's 100,000,000 LRG "pronounced large 😆" will be distributed in the LandRush game’s initial land sale.
+Half of the total supply of Gold, that's 100,000,000 LRG "pronounced large" will be distributed in the LandRush game’s initial land sale.  The total distribution of LRG is 200,000,000.  Given laws of supply and demand, as users use the Gold for learning Crypto, the value of Gold will increase in direct relation to demand.
+
+Demand will come from the target demographic - people with interest in learning about Crypto. Demand will increase if people see value in owning digital land, accessing the learning content, entertain themselves with mining artifacts and crafting jewels and gems, the more they use, the more the value grows.
 
 Gold will be distributed in the following schedule:
+
 ### Gold Distribution
 
 Land Supply | Gold Distributed to Buyer | Gold Supply
@@ -25,9 +28,10 @@ Pending future development and the successful completion of the crowdsale, Gold 
 * Crafting artifacts and tools that allow users to be more successful in the LandRush game.  
 * Incentivize labeling/categorizing real-world data on the land.  For adding real-world geo-spacial data, users will be rewarded with Gold.  
 * Token Curated Registries (TCRs) to curate places into more helpful/valuable lists, like a decentralized Yelp.
- 
-A TCR may be used, for instance, if a new Restaurant were to be opened in player Bobby's tile. Bobby or some party with an incentive to market the restaurant has an opportunity to add the Restaurant to a 5-star restaurant curated list. Bobby could pay to add the restaurant to the list.  To keep things honest, a challenger may decide the Restaurant is not deserving of such a list.  Anyone in the community can be made aware of the challenge, and can anonymously vote yay or nay on the Restaurant.  After voting closes, the group with majority votes wins and receive the payout the challenger must offer up to challenge.  This game can continue ad-infinetum for any multitude of listings.
+* Paying for continued development and value creation in the Game.
 
 # Is there anything else interesting about Gold?
 
-Gold is tied to LayerOne land.  This makes it interesting for several reasons.  As the demand increases for land, more Gold will be needed to purchase the land.  If the land value drops, less Gold will purchase more land.  If land and Gold value drops or increase together, the two assets will be stable relative each other but their value in theory will fluctuate with the open Ethereum market.  The Ethereum market will be able to independently exchange for land or gold, and it will also be interesting which is perceived to have more value and how the market will value either currency as the price moves against/with Ethereum.
+Gold is also closely related to LayerOne land.  In peer to peer sales, users can accept Gold for land and offer to pay for land in Gold.
+
+This makes it interesting for several reasons.  As the demand increases for land, more Gold will be needed to purchase the land.  If the land value drops, less Gold will purchase more land.  If land and Gold value drops or increase together, the two assets will be stable relative each other but their value in theory will fluctuate with the open Ethereum market.  The Ethereum market will be able to independently exchange for land or gold, and it will also be interesting which is perceived to have more value and how the market will value either currency as the price moves against/with Ethereum.
